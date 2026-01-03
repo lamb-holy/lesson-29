@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="list">
+                <li>Home</li>
+                <li>Shop</li>
+                <li>Contacts</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <button class="buy" type="button">Buy now</button>
+            <div class="card">
+                <img width="250px" src="https://picsum.photos/600/400" alt="picture">
+                <div class="overlay">
+                    <p>Product details</p>
+                    <button class="btn-open" data-modal-open>Open modal</button>
+                </div>
+            </div>
+
+            <div class="backdrop is-hidden" data-modal>
+                <div class="modal">
+                    <button class="btn" data-modal-close>✕</button>
+                    <h1>Product info</h1>
+                    <p>Це приклад модального вікна з анімацією.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="modal.js"></script>
+</body>
+
+</html>
